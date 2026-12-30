@@ -1,26 +1,39 @@
-<<<<<<< HEAD
-﻿target/
+target/
 .idea/
 .vscode/
+node_modules/
+dist/
 *.class
 *.log
 
-# Archivos locales y credenciales
+# Credenciales y configuraciones privadas
 .env
 .env.*
 !.env.example
 application-local.properties
 application-secret.properties
 
-# Archivos temporales del sistema
+# Archivos temporales
 Thumbs.db
 .DS_Store
-
 salida.txt
-=======
-target/
-.idea/
-.vscode/
-nbproject/private/
-*.class
->>>>>>> origin/main
+
+# Respaldos y archivos locales
+*.backup
+# Carpetas de entregas y evidencias duplicadas
+GA8-220501096-AA1-EV02-GEXTEK-JM/
+GEXTEK-JM-ENTREGA-FINAL/
+GEXTEK-JM-ENTREGA/
+evidencias/
+RESPALDO-BASE-DATOS/
+
+# Scripts locales de inicio
+INICIAR-BACKEND.ps1
+INICIAR-FRONTEND.ps1
+INICIAR-GEXTEK-JM.ps1
+
+# Archivos de respaldo
+pom-respaldo.xml
+
+# Archivos temporales de diagnostico
+error-arranque.txt

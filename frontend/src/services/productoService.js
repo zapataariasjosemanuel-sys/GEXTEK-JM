@@ -1,6 +1,6 @@
-﻿import axios from "axios";
+import axios from "axios";
 
-const API_URL = "http://localhost:8081/api/productos";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:8081"}/api/productos`;
 
 const productoService = {
     listar: async () => {

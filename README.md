@@ -30,7 +30,7 @@ Módulo de gestión de productos del inventario construido con **Spring Boot 3**
 ## Ejecución (PowerShell)
 
 ```powershell
-$env:DB_PASSWORD = "TU_CONTRASEÑA_DE_POSTGRES"
+$env:GEXTEK_DB_PASSWORD = "TU_CONTRASEÑA_DE_POSTGRES"
 mvn spring-boot:run
 ```
 

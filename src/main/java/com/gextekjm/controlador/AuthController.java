@@ -9,6 +9,7 @@ import jakarta.validation.Valid;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -18,6 +19,7 @@ import org.springframework.web.bind.annotation.RestController;
  * Controlador REST para registrar usuarios y validar el inicio de sesión.
  * Todas las respuestas se envían en JSON con codificación UTF-8.
  */
+@CrossOrigin(origins = {"http://localhost:5173", "http://localhost:5175"})
 @RestController
 @RequestMapping(value = "/api/auth", produces = "application/json;charset=UTF-8")
 public class AuthController {
