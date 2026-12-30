@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 import java.util.Map;
 
-@CrossOrigin(origins = {"http://localhost:5173", "http://localhost:5175"})
+@CrossOrigin(origins = {"http://localhost:5173", "http://localhost:5175", "https://gextek-jm.vercel.app"})
 @RestController
 @RequestMapping("/api/productos")
 public class ProductoRestController {
